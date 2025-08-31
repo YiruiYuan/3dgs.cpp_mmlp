@@ -1,0 +1,17 @@
+# Hashes of file build rules.
+20daa2e6ebb657caf8d715c523bb89c1 /home/eric/Desktop/3DGS.cpp_0520/apps/apple/VulkanSplatting/ThirdParty
+6d70669a494ba4a15573003cf7b7cc2c /home/eric/Desktop/3DGS.cpp_0520/apps/apple/VulkanSplatting/shaders.h
+a825cc26c299649b018549a4e5ab206d apps/apple/CMakeFiles/xcode_setup
+a825cc26c299649b018549a4e5ab206d apps/apple/CMakeFiles/xcode_thirdparty
+5b5c7a24856393dbb8b839d7433233a4 shaders/calibrate.spv
+c41a238cdff5e59378f2ee897977b20b shaders/hist.spv
+9a39eaca5cd1d3b6a5e6ce4414fed6a0 shaders/precomp_cov3d.spv
+7b569d05d8575dd8b6656855e56be5a9 shaders/prefix_sum.spv
+90019f41520c5497420b159c3d3941f4 shaders/preprocess.spv
+dc92036ceed8e85890f8130c47762be0 shaders/preprocess_sort.spv
+678b341ba9d4d1a824e728e051ab13b0 shaders/render.spv
+facec5fbb76f99de8b0b578fb051ba7e shaders/shaders.h
+49481a70a5fa2f239306c636135f5787 shaders/sort.spv
+add7c5365febceb77587a95780d9831f shaders/tile_boundary.spv
+bc64751688b0b255ca4687524270e0be src/shaders/CMakeFiles/shaders
+bc64751688b0b255ca4687524270e0be src/shaders/CMakeFiles/xcode_shaders

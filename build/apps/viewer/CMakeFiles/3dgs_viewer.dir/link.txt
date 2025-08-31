@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/3dgs_viewer.dir/main.cpp.o -o 3dgs_viewer  ../../_deps/libenvpp-build/libenvpp.a ../../src/lib3dgs_cpp.a ../../_deps/fmt-build/libfmt.a /usr/lib/x86_64-linux-gnu/libvulkan.so /usr/lib/x86_64-linux-gnu/libglfw.so.3.3 ../../_deps/spdlog-build/libspdlog.a -ldl 

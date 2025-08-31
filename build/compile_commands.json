@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-build",
+  "command": "/usr/bin/c++ -DLIBENVPP_CHECKS_ENABLED=0 -DLIBENVPP_PLATFORM_UNIX=1 -DLIBENVPP_PLATFORM_WINDOWS=0 -DLIBENVPP_TESTS_ENABLED=0 -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/include -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -pedantic -g -fdiagnostics-color -o CMakeFiles/libenvpp.dir/source/levenshtein.cpp.o -c /home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/levenshtein.cpp",
+  "file": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/levenshtein.cpp",
+  "output": "_deps/libenvpp-build/CMakeFiles/libenvpp.dir/source/levenshtein.cpp.o"
+},
+{
+  "directory": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-build",
+  "command": "/usr/bin/c++ -DLIBENVPP_CHECKS_ENABLED=0 -DLIBENVPP_PLATFORM_UNIX=1 -DLIBENVPP_PLATFORM_WINDOWS=0 -DLIBENVPP_TESTS_ENABLED=0 -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/include -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -pedantic -g -fdiagnostics-color -o CMakeFiles/libenvpp.dir/source/libenvpp_environment_unix.cpp.o -c /home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/libenvpp_environment_unix.cpp",
+  "file": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/libenvpp_environment_unix.cpp",
+  "output": "_deps/libenvpp-build/CMakeFiles/libenvpp.dir/source/libenvpp_environment_unix.cpp.o"
+},
+{
+  "directory": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-build",
+  "command": "/usr/bin/c++ -DLIBENVPP_CHECKS_ENABLED=0 -DLIBENVPP_PLATFORM_UNIX=1 -DLIBENVPP_PLATFORM_WINDOWS=0 -DLIBENVPP_TESTS_ENABLED=0 -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/include -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -pedantic -g -fdiagnostics-color -o CMakeFiles/libenvpp.dir/source/libenvpp_environment_windows.cpp.o -c /home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/libenvpp_environment_windows.cpp",
+  "file": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/libenvpp_environment_windows.cpp",
+  "output": "_deps/libenvpp-build/CMakeFiles/libenvpp.dir/source/libenvpp_environment_windows.cpp.o"
+},
+{
+  "directory": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-build",
+  "command": "/usr/bin/c++ -DLIBENVPP_CHECKS_ENABLED=0 -DLIBENVPP_PLATFORM_UNIX=1 -DLIBENVPP_PLATFORM_WINDOWS=0 -DLIBENVPP_TESTS_ENABLED=0 -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/include -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -pedantic -g -fdiagnostics-color -o CMakeFiles/libenvpp.dir/source/libenvpp_environment.cpp.o -c /home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/libenvpp_environment.cpp",
+  "file": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/libenvpp_environment.cpp",
+  "output": "_deps/libenvpp-build/CMakeFiles/libenvpp.dir/source/libenvpp_environment.cpp.o"
+},
+{
+  "directory": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-build",
+  "command": "/usr/bin/c++ -DLIBENVPP_CHECKS_ENABLED=0 -DLIBENVPP_PLATFORM_UNIX=1 -DLIBENVPP_PLATFORM_WINDOWS=0 -DLIBENVPP_TESTS_ENABLED=0 -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/include -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -pedantic -g -fdiagnostics-color -o CMakeFiles/libenvpp.dir/source/libenvpp_errors.cpp.o -c /home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/libenvpp_errors.cpp",
+  "file": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/libenvpp-src/source/libenvpp_errors.cpp",
+  "output": "_deps/libenvpp-build/CMakeFiles/libenvpp.dir/source/libenvpp_errors.cpp.o"
+},
+{
+  "directory": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-build",
+  "command": "/usr/bin/c++  -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/include -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles/fmt.dir/src/format.cc.o -c /home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/src/format.cc",
+  "file": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/src/format.cc",
+  "output": "_deps/fmt-build/CMakeFiles/fmt.dir/src/format.cc.o"
+},
+{
+  "directory": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-build",
+  "command": "/usr/bin/c++  -I/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/include -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles/fmt.dir/src/os.cc.o -c /home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/src/os.cc",
+  "file": "/home/eric/Desktop/3DGS.cpp_0520/build/_deps/fmt-src/src/os.cc",
+  "output": "_deps/fmt-build/CMakeFiles/fmt.dir/src/os.cc.o"
+}
+]

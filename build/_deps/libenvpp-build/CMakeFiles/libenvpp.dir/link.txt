@@ -1,0 +1,2 @@
+/usr/bin/ar qc libenvpp.a CMakeFiles/libenvpp.dir/source/levenshtein.cpp.o CMakeFiles/libenvpp.dir/source/libenvpp_environment_unix.cpp.o CMakeFiles/libenvpp.dir/source/libenvpp_environment_windows.cpp.o CMakeFiles/libenvpp.dir/source/libenvpp_environment.cpp.o CMakeFiles/libenvpp.dir/source/libenvpp_errors.cpp.o
+/usr/bin/ranlib libenvpp.a

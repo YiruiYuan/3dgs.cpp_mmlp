@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG CMakeFiles/embedfile.dir/__/__/cmake/embedfile.c.o -o embedfile 
